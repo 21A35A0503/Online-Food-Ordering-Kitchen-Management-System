@@ -1,0 +1,26 @@
+Order ID: fff74d02-f6aa-4925-b6fb-ae15159ff233
+            Customer: Harika
+            Food Item: Pizza
+            Quantity: 2
+
+            Order ID: 332ff7db-67a1-4270-a30b-4cd726bbbcac
+            Customer: Sara
+            Food Item: Pasta
+            Quantity: 3
+
+            Order ID: d9b2286d-b1c5-4db8-84d2-8164a678ca38
+            Customer: Sara
+            Food Item: Pasta
+            Quantity: 3
+
+            Order ID: 402aaf9b-62df-45a6-b254-086263614f82
+            Customer: Ramya
+            Food Item: Pasta
+            Quantity: 2
+
+            Order ID: 300ec024-25e1-4d2c-ad7a-5387c92d1782
+        Customer: Harika
+        Food Item: Lasanga-al-Forno
+        Quantity: 1
+
+        
